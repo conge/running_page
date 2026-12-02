@@ -2,3 +2,5 @@
 # Ci
 black==26.10.1
 ruff==0.17.3
+pytest
+google-auth[requests]>=2,<3
