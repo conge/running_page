@@ -1,0 +1,111 @@
+<gpx xmlns:ns3="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ns2="http://www.garmin.com/xmlschemas/GpxExtensions/v3" creator="Garmin Connect" version="1.1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/11.xsd">
+  <extensions>
+<distance>5201.57</distance>
+<average_hr>139.0</average_hr>
+<average_speed>2.7929999828338623</average_speed>
+<start_time>2026-12-15T16:09:41+00:00</start_time>
+<end_time>2026-12-15T16:40:43.543000+00:00</end_time>
+<moving_time>1849.247</moving_time>
+<elapsed_time>1875.925</elapsed_time>
+</extensions>
+<metadata>
+    <link href="connect.garmin.com">
+      <text>Garmin Connect</text>
+    </link>
+    <time>2026-12-15T16:09:41.000Z</time>
+  </metadata>
+  <trk>
+    <name>Mazatlán Running</name>
+    <type>running</type>
+    <trkseg>
+      <trkpt lat="23.19483135826885700225830078125" lon="-106.4135572873055934906005859375">
+        <ele>55.40000152587890625</ele>
+        <time>2026-12-15T16:10:30.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:atemp>28.0</ns3:atemp>
+            <ns3:hr>89</ns3:hr>
+            <ns3:cad>95</ns3:cad>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="23.19466405548155307769775390625" lon="-106.41309904865920543670654296875">
+        <ele>55.40000152587890625</ele>
+        <time>2026-12-15T16:10:31.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:atemp>28.0</ns3:atemp>
+            <ns3:hr>92</ns3:hr>
+            <ns3:cad>95</ns3:cad>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="23.19457353092730045318603515625" lon="-106.413075663149356842041015625">
+        <ele>55.40000152587890625</ele>
+        <time>2026-12-15T16:10:32.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:atemp>28.0</ns3:atemp>
+            <ns3:hr>95</ns3:hr>
+            <ns3:cad>94</ns3:cad>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="23.19460253231227397918701171875" lon="-106.4130644313991069793701171875">
+        <ele>54.799999237060546875</ele>
+        <time>2026-12-15T16:10:36.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:atemp>28.0</ns3:atemp>
+            <ns3:hr>102</ns3:hr>
+            <ns3:cad>95</ns3:cad>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="23.1945486366748809814453125" lon="-106.4130751602351665496826171875">
+        <ele>55.40000152587890625</ele>
+        <time>2026-12-15T16:10:39.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:atemp>28.0</ns3:atemp>
+            <ns3:hr>105</ns3:hr>
+            <ns3:cad>95</ns3:cad>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="23.19457202218472957611083984375" lon="-106.41300651244819164276123046875">
+        <ele>55.40000152587890625</ele>
+        <time>2026-12-15T16:10:41.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:atemp>28.0</ns3:atemp>
+            <ns3:hr>108</ns3:hr>
+            <ns3:cad>95</ns3:cad>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="23.1946034543216228485107421875" lon="-106.4129467494785785675048828125">
+        <ele>55.59999847412109375</ele>
+        <time>2026-12-15T16:10:44.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:atemp>28.0</ns3:atemp>
+            <ns3:hr>110</ns3:hr>
+            <ns3:cad>96</ns3:cad>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="23.54801324196159839630126953125" lon="-106.98011375963687896728515625">
+        <ele>51.799999237060546875</ele>
+        <time>2026-12-15T16:36:44.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:atemp>27.0</ns3:atemp>
+            <ns3:hr>123</ns3:hr>
+            <ns3:cad>93</ns3:cad>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

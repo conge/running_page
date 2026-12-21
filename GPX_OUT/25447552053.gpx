@@ -1,0 +1,22 @@
+<gpx xmlns:ns3="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ns2="http://www.garmin.com/xmlschemas/GpxExtensions/v3" creator="Garmin Connect" version="1.1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/11.xsd">
+  <extensions>
+<distance>4080.19</distance>
+<average_hr>132.0</average_hr>
+<average_speed>2.953000068664551</average_speed>
+<start_time>2026-12-17T04:51:09+00:00</start_time>
+<end_time>2026-12-17T05:14:10.573000+00:00</end_time>
+<moving_time>1380.703</moving_time>
+<elapsed_time>1622.288</elapsed_time>
+</extensions>
+<metadata>
+    <link href="connect.garmin.com">
+      <text>Garmin Connect</text>
+    </link>
+    <time>2026-12-17T04:51:09.000Z</time>
+  </metadata>
+  <trk>
+    <name>Treadmill Running</name>
+    <type>treadmill_running</type>
+    <trkseg/>
+  </trk>
+</gpx>
